@@ -1,0 +1,25 @@
+.a{
+    
+    margin-left:  10px; 
+    display: inline-block;
+    color: black;
+    font-weight: bold;
+    font-size: x-large;
+}
+.b{
+    margin-left:50px ;
+    color: black;
+   font-size: x-large;
+   font-weight: bold;
+}
+
+div{
+    background-color: #F9DFDF;
+    
+}
+h1{
+   text-align: center;
+}
+body{
+    background-color: #FCF8F8;
+}

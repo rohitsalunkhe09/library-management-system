@@ -1,0 +1,46 @@
+<h1>Manage Books</h1>
+
+<a href="/add-book">
+<button>Add Book</button>
+</a>
+
+<br><br>
+
+<table border="1" cellpadding="10">
+
+<tr>
+<th>ID</th>
+<th>Title</th>
+<th>Author</th>
+<th>Category</th>
+<th>Copies</th>
+<th>Action</th>
+</tr>
+
+{% for book in books %}
+
+<tr>
+
+<td>{{book.id}}</td>
+<td>{{book.title}}</td>
+<td>{{book.author}}</td>
+<td>{{book.category}}</td>
+<td>{{book.copies}}</td>
+
+<td>
+
+<a href="/edit/{{book.id}}">
+<button>Edit</button>
+</a>
+
+<a href="/delete/{{book.id}}" onclick="return confirm('Delete this book?')">
+<button>Delete</button>
+</a>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>

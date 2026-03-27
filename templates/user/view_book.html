@@ -1,0 +1,35 @@
+<h2>Books Available</h2>
+
+<table border="1">
+
+<tr>
+<th>Title</th>
+<th>Author</th>
+<th>Copies</th>
+<th>Action</th>
+</tr>
+
+{% for book in books %}
+
+<tr>
+
+<td>{{ book.title }}</td>
+<td>{{ book.author }}</td>
+<td>{{ book.copies }}</td>
+
+<td>
+
+<a href="/add-to-cart/{{book.id}}">
+<button>Add to Cart</button>
+</a>
+</td>
+
+</td>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>

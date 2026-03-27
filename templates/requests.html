@@ -1,0 +1,40 @@
+<h1>Book Requests</h1>
+
+<table border="1">
+
+<tr>
+<th>User</th>
+<th>Book</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+{% for r in requests %}
+
+<tr>
+
+<td>{{r.username}}</td>
+<td>{{r.title}}</td>
+<td>{{r.status}}</td>
+
+<td>
+
+{% if r.status == "pending" %}
+
+<a href="/approve-request/{{r.id}}">
+<button>Approve</button>
+</a>
+
+{% else %}
+
+Approved
+
+{% endif %}
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>

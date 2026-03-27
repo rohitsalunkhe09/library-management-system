@@ -1,0 +1,32 @@
+<h1>Library Books</h1>
+
+<table border="1">
+
+<tr>
+<th>Title</th>
+<th>Author</th>
+<th>Category</th>
+<th>Copies</th>
+<th>Action</th>
+</tr>
+
+{% for book in books %}
+
+<tr>
+
+<td>{{book.title}}</td>
+<td>{{book.author}}</td>
+<td>{{book.category}}</td>
+<td>{{book.copies}}</td>
+
+<td>
+<a href="/request/{{book.id}}">
+<button>Request Book</button>
+</a>
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>

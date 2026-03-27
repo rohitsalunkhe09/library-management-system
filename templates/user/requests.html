@@ -1,0 +1,17 @@
+<h2>Book Requests</h2>
+
+{% for r in requests %}
+
+<p>
+
+{{ r.user_name }} requested {{ r.title }}
+
+{% if r.status == "pending" %}
+<a href="/approve/{{ r.id }}">Approve</a>
+{% else %}
+Approved
+{% endif %}
+
+</p>
+
+{% endfor %}
